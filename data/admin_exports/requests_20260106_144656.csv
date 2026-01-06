@@ -1,0 +1,76 @@
+id,user_id,doc_type,language,title_topic,export_format,status,created_at
+75,1979430146,article,uz,Boshlash,DOCX,processing,2026-01-06 09:46:41.643872
+74,1979430146,article,uz,Yordam,DOCX,processing,2026-01-06 09:46:38.801969
+73,1979430146,article,uz,Miya,DOCX,done,2026-01-06 09:28:00.831542
+72,1023561736,diploma,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,done,2026-01-06 09:23:00.103043
+71,1023561736,diploma,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",PDF,done,2026-01-06 09:12:44.427541
+70,1023561736,article,uz,Yangi O'zbekiston,DOCX,done,2026-01-06 09:02:23.961792
+69,1023561736,article,uz,Hayot saboqlari,DOCX,done,2026-01-06 08:14:43.453030
+68,1023561736,article,uz,hayot sinovlari,DOCX,done,2026-01-06 07:45:14.631053
+67,1979430146,article,uz,miya,DOCX,processing,2026-01-06 07:41:07.263712
+66,1023561736,article,uz,Hayot sinovlari,DOCX,processing,2026-01-06 07:04:25.203000
+65,1023561736,diploma,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-06 06:40:27.919131
+64,1023561736,article,uz,,DOCX,processing,2026-01-06 06:39:37.957081
+63,1023561736,diploma,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-06 06:34:55.221833
+62,1023561736,article,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 13:44:08.197807
+61,1023561736,article,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",PDF,processing,2026-01-05 12:36:12.719309
+60,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 12:00:37.536577
+59,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:38:31.607159
+58,1023561736,article,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:35:10.798098
+57,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:31:41.394757
+56,1023561736,article,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:22:52.141665
+55,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:19:56.291626
+54,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:18:39.799261
+53,1023561736,article,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:17:35.265547
+52,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:15:38.122677
+51,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:14:51.237021
+50,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:10:27.758819
+49,1023561736,article,uz,,DOCX,processing,2026-01-05 11:10:01.875986
+48,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:08:53.531672
+47,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,queued,2026-01-05 11:06:20.833567
+46,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:02:29.813300
+45,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 11:00:13.173706
+44,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:59:13.992230
+43,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:55:08.558672
+42,1023561736,article,uz,,DOCX,processing,2026-01-05 10:50:03.367744
+41,1023561736,article,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:49:24.183083
+40,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:39:19.839937
+39,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:36:41.273191
+38,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:35:06.472578
+37,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:32:44.902792
+36,1023561736,article,uz,,DOCX,processing,2026-01-05 10:32:14.246762
+35,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",PDF,error,2026-01-05 10:31:54.465813
+34,1023561736,coursework,uz,"UNIX xususiyatlari, afzalliklari va kamchiliklari",DOCX,processing,2026-01-05 10:30:46.810430
+33,1023561736,article,uz,Hayot sinovlari,DOCX,processing,2026-01-05 09:51:22.083324
+32,1023561736,coursework,uz,Hayvonlar shahri,DOCX,processing,2026-01-05 09:47:49.422935
+31,1023561736,coursework,uz,Hayvonlar shahri,DOCX,processing,2026-01-05 09:46:34.120749
+30,1023561736,coursework,uz,Hayvonlar shahri,DOCX,processing,2026-01-05 09:43:15.516550
+29,1023561736,coursework,uz,Hayvonlar shaharchasi,DOCX,processing,2026-01-05 09:40:44.686119
+28,1023561736,article,uz,,DOCX,processing,2026-01-05 09:38:11.541725
+27,1023561736,coursework,uz,Hayvonlar shaharchasi,DOCX,processing,2026-01-05 09:37:56.814345
+26,1023561736,coursework,uz,Hayvonlar shaharchasi,PDF,processing,2026-01-05 09:35:12.923707
+25,1023561736,article,uz,Hayot sinovlari,DOCX,processing,2026-01-05 09:31:17.761305
+24,1023561736,article,uz,Hayot sinovlari,DOCX,processing,2026-01-05 09:28:49.791210
+23,1023561736,article,uz,Hayot sinovlari,DOCX,done,2026-01-05 09:20:45.334860
+22,1023561736,article,uz,Hayot beshavqat,DOCX,done,2026-01-05 09:04:11.890625
+21,1979430146,article,uz,Miya,DOCX,done,2026-01-05 08:55:29.144587
+20,1979430146,article,uz,Boshlash,DOCX,processing,2026-01-05 08:55:05.315419
+19,1979430146,article,uz,Boshlash,DOCX,processing,2026-01-05 08:54:59.905477
+18,1023561736,article,uz,Hayvonlar shahri,DOCX,done,2026-01-05 07:44:52.408970
+17,1023561736,article,uz,Hayvonlar shahri,DOCX,done,2026-01-05 07:43:56.097219
+16,1023561736,article,uz,Hayvonlar shahri,DOCX,done,2026-01-05 07:30:51.135396
+15,1023561736,article,uz,Hayvonlar shahri,DOCX,done,2026-01-05 07:28:40.950056
+14,1023561736,article,uz,,DOCX,processing,2026-01-05 07:27:59.492319
+13,1023561736,article,uz,Hayvonlar shahri,DOCX,done,2026-01-05 07:20:01.272765
+12,1023561736,article,uz,Hayvonlar shahri,DOCX,processing,2026-01-05 07:17:31.290215
+11,1023561736,article,uz,Hayvonlar shahri,DOCX,processing,2026-01-05 07:15:53.309917
+10,1023561736,article,uz,Hayvonlar shahri,DOCX,done,2026-01-05 07:07:06.958131
+9,1023561736,article,uz,Hayvonlar shahri,DOCX,processing,2026-01-05 06:59:33.435832
+8,1023561736,manual,uz,Hayvonlar shahri,DOCX,done,2026-01-05 06:43:53.852865
+7,1023561736,article,uz,,DOCX,done,2026-01-05 06:43:15.445734
+6,1023561736,dissertation,uz,Hayvonlar shahri,DOCX,error,2026-01-05 06:42:09.354170
+5,1023561736,diploma,uz,Hayvonlar,DOCX,done,2026-01-05 06:40:56.782730
+4,1023561736,thesis,uz,Hayot saboqlari,DOCX,done,2026-01-05 06:39:49.104254
+3,1023561736,coursework,uz,Hayot saboqlari,DOCX,done,2026-01-05 06:38:22.372026
+2,1023561736,article,uz,,DOCX,done,2026-01-05 06:37:29.743958
+1,1023561736,article,uz,Hayot saboqlari,DOCX,done,2026-01-05 06:36:47.288107
